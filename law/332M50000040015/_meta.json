@@ -4,13 +4,13 @@
   "略称": "措規",
   "law_num": "昭和三十二年大蔵省令第十五号",
   "promulgation_date": "1957-03-31",
-  "law_revision_id": "332M50000040015_20261126_508M60000040021",
-  "amendment_enforcement_date": null,
+  "law_revision_id": "332M50000040015_20261201_508M60000040021",
+  "amendment_enforcement_date": "2026-12-01",
   "amendment_promulgate_date": "2026-03-31",
   "amendment_law_num": "令和八年財務省令第二十一号",
   "amendment_law_title": "租税特別措置法施行規則等の一部を改正する省令",
-  "current_revision_status": "UnEnforced",
-  "article_count": 405,
+  "current_revision_status": "CurrentEnforced",
+  "article_count": 406,
   "suppl_count": 403,
   "has_appendix": true,
   "articles": [
@@ -660,6 +660,14 @@
       "caption": "（一時所得となる財産形成給付金等の中途支払理由）",
       "elm": "Mp-At_11_4",
       "file": "articles/At_11_4.md",
+      "breadcrumb": "第二章　所得税法の特例"
+    },
+    {
+      "num": "11_5",
+      "title": "第十一条の五",
+      "caption": "（給与所得控除の最低控除額等の特例）",
+      "elm": "Mp-At_11_5",
+      "file": "articles/At_11_5.md",
       "breadcrumb": "第二章　所得税法の特例"
     },
     {
@@ -1337,7 +1345,7 @@
     {
       "num": "19_10_2",
       "title": "第十九条の十の二",
-      "caption": "（令和七年分以後の各年分の基礎控除等の特例）",
+      "caption": "（令和八年分以後の各年分の基礎控除等の特例）",
       "elm": "Mp-At_19_10_2",
       "file": "articles/At_19_10_2.md",
       "breadcrumb": "第二章　所得税法の特例"

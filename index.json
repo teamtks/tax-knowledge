@@ -37,9 +37,9 @@
       "law_title": "租税特別措置法",
       "略称": "措法",
       "law_num": "昭和三十二年法律第二十六号",
-      "law_revision_id": "332AC0000000026_20261126_508AC0000000012",
-      "amendment_enforcement_date": null,
-      "article_count": 496,
+      "law_revision_id": "332AC0000000026_20261201_508AC0000000012",
+      "amendment_enforcement_date": "2026-12-01",
+      "article_count": 497,
       "path": "law/332AC0000000026/"
     },
     {
@@ -47,9 +47,9 @@
       "law_title": "租税特別措置法施行令",
       "略称": "措令",
       "law_num": "昭和三十二年政令第四十三号",
-      "law_revision_id": "332CO0000000043_20261124_508CO0000000098",
-      "amendment_enforcement_date": "2026-11-24",
-      "article_count": 526,
+      "law_revision_id": "332CO0000000043_20261201_508CO0000000098",
+      "amendment_enforcement_date": "2026-12-01",
+      "article_count": 527,
       "path": "law/332CO0000000043/"
     },
     {
@@ -57,9 +57,9 @@
       "law_title": "租税特別措置法施行規則",
       "略称": "措規",
       "law_num": "昭和三十二年大蔵省令第十五号",
-      "law_revision_id": "332M50000040015_20261126_508M60000040021",
-      "amendment_enforcement_date": null,
-      "article_count": 405,
+      "law_revision_id": "332M50000040015_20261201_508M60000040021",
+      "amendment_enforcement_date": "2026-12-01",
+      "article_count": 406,
       "path": "law/332M50000040015/"
     },
     {
@@ -87,8 +87,8 @@
       "law_title": "所得税法",
       "略称": "所法",
       "law_num": "昭和四十年法律第三十三号",
-      "law_revision_id": "340AC0000000033_20261001_507AC0000000070",
-      "amendment_enforcement_date": "2026-10-01",
+      "law_revision_id": "340AC0000000033_20261201_508AC0000000012",
+      "amendment_enforcement_date": "2026-12-01",
       "article_count": 302,
       "path": "law/340AC0000000033/"
     },
@@ -107,8 +107,8 @@
       "law_title": "所得税法施行令",
       "略称": "所令",
       "law_num": "昭和四十年政令第九十六号",
-      "law_revision_id": "340CO0000000096_20260522_508CO0000000093",
-      "amendment_enforcement_date": "2026-05-22",
+      "law_revision_id": "340CO0000000096_20261201_508CO0000000093",
+      "amendment_enforcement_date": "2026-12-01",
       "article_count": 462,
       "path": "law/340CO0000000096/"
     },
@@ -127,8 +127,8 @@
       "law_title": "所得税法施行規則",
       "略称": "所規",
       "law_num": "昭和四十年大蔵省令第十一号",
-      "law_revision_id": "340M50000040011_20261001_507M60000040018",
-      "amendment_enforcement_date": "2026-10-01",
+      "law_revision_id": "340M50000040011_20261201_508M60000040017",
+      "amendment_enforcement_date": "2026-12-01",
       "article_count": 251,
       "path": "law/340M50000040011/"
     },

@@ -4,13 +4,13 @@
   "略称": "措法",
   "law_num": "昭和三十二年法律第二十六号",
   "promulgation_date": "1957-03-31",
-  "law_revision_id": "332AC0000000026_20261126_508AC0000000012",
-  "amendment_enforcement_date": null,
+  "law_revision_id": "332AC0000000026_20261201_508AC0000000012",
+  "amendment_enforcement_date": "2026-12-01",
   "amendment_promulgate_date": "2026-03-31",
   "amendment_law_num": "令和八年法律第十二号",
   "amendment_law_title": "所得税法等の一部を改正する法律",
-  "current_revision_status": "UnEnforced",
-  "article_count": 496,
+  "current_revision_status": "CurrentEnforced",
+  "article_count": 497,
   "suppl_count": 490,
   "has_appendix": false,
   "articles": [
@@ -649,9 +649,17 @@
     {
       "num": "29_4",
       "title": "第二十九条の四",
-      "caption": "（退職勤労者が弁済を受ける未払賃金に係る課税の特例）",
+      "caption": "（給与所得控除の最低控除額等の特例）",
       "elm": "Mp-At_29_4",
       "file": "articles/At_29_4.md",
+      "breadcrumb": "第二章　所得税法の特例 > 第三節　給与所得及び退職所得等"
+    },
+    {
+      "num": "29_5",
+      "title": "第二十九条の五",
+      "caption": "（退職勤労者が弁済を受ける未払賃金に係る課税の特例）",
+      "elm": "Mp-At_29_5",
+      "file": "articles/At_29_5.md",
       "breadcrumb": "第二章　所得税法の特例 > 第三節　給与所得及び退職所得等"
     },
     {
@@ -1489,7 +1497,7 @@
     {
       "num": "41_16_2",
       "title": "第四十一条の十六の二",
-      "caption": "（令和七年分以後の各年分の基礎控除等の特例）",
+      "caption": "（令和八年分以後の各年分の基礎控除等の特例）",
       "elm": "Mp-At_41_16_2",
       "file": "articles/At_41_16_2.md",
       "breadcrumb": "第二章　所得税法の特例 > 第六節　その他の特例"
