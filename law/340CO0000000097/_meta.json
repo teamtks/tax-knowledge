@@ -11,7 +11,7 @@
   "amendment_law_title": "法人税法施行令及び法人税法施行令及び法人税法施行令等の一部を改正する政令の一部を改正する政令の一部を改正する政令",
   "current_revision_status": "CurrentEnforced",
   "article_count": 465,
-  "suppl_count": 324,
+  "suppl_count": 325,
   "has_appendix": false,
   "articles": [
     {
@@ -5355,6 +5355,11 @@
       "amend_law_num": "令和八年三月三一日政令第九四号",
       "label": "附　則",
       "file": "suppl/令和八年三月三一日政令第九四号.md"
+    },
+    {
+      "amend_law_num": "令和八年一一月二七日政令第三六三号",
+      "label": "附　則",
+      "file": "suppl/令和八年一一月二七日政令第三六三号.md"
     }
   ]
 }
