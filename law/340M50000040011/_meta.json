@@ -4,13 +4,13 @@
   "略称": "所規",
   "law_num": "昭和四十年大蔵省令第十一号",
   "promulgation_date": "1965-03-31",
-  "law_revision_id": "340M50000040011_20261211_508M60000040017",
-  "amendment_enforcement_date": "2026-12-11",
+  "law_revision_id": "340M50000040011_20270101_508M60000040017",
+  "amendment_enforcement_date": "2027-01-01",
   "amendment_promulgate_date": "2026-03-31",
   "amendment_law_num": "令和八年財務省令第十七号",
   "amendment_law_title": "所得税法施行規則の一部を改正する省令",
   "current_revision_status": "CurrentEnforced",
-  "article_count": 251,
+  "article_count": 252,
   "suppl_count": 159,
   "has_appendix": true,
   "articles": [
@@ -1908,6 +1908,14 @@
       "caption": "（源泉徴収票に係る電磁的方法による提供の承諾）",
       "elm": "Mp-At_95_2",
       "file": "articles/At_95_2.md",
+      "breadcrumb": "第五編　雑則 > 第一章　支払調書の提出等の義務"
+    },
+    {
+      "num": "95_3",
+      "title": "第九十五条の三",
+      "caption": "（源泉徴収票の提出の特例）",
+      "elm": "Mp-At_95_3",
+      "file": "articles/At_95_3.md",
       "breadcrumb": "第五編　雑則 > 第一章　支払調書の提出等の義務"
     },
     {

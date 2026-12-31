@@ -4,13 +4,13 @@
   "略称": "地令",
   "law_num": "昭和二十五年政令第二百四十五号",
   "promulgation_date": "1950-07-31",
-  "law_revision_id": "325CO0000000245_20261230_508CO0000000251",
-  "amendment_enforcement_date": "2026-12-30",
-  "amendment_promulgate_date": "2026-08-07",
-  "amendment_law_num": "令和八年政令第二百五十一号",
-  "amendment_law_title": "地方税法施行令の一部を改正する政令",
+  "law_revision_id": "325CO0000000245_20270101_508CO0000000083",
+  "amendment_enforcement_date": "2027-01-01",
+  "amendment_promulgate_date": "2026-03-31",
+  "amendment_law_num": "令和八年政令第八十三号",
+  "amendment_law_title": "地方税法施行令等の一部を改正する政令",
   "current_revision_status": "CurrentEnforced",
-  "article_count": 855,
+  "article_count": 856,
   "suppl_count": 624,
   "has_appendix": false,
   "articles": [
@@ -945,9 +945,17 @@
     {
       "num": "8_2_3",
       "title": "第八条の二の三",
-      "caption": "（公的年金等受給者の扶養親族等申告書に記載すべき事項の電磁的方法による提供）",
+      "caption": "（公的年金等受給者の扶養親族等申告書の提出を要しない公的年金等の額）",
       "elm": "Mp-At_8_2_3",
       "file": "articles/At_8_2_3.md",
+      "breadcrumb": "第二章　道府県の普通税 > 第一節　道府県民税"
+    },
+    {
+      "num": "8_2_4",
+      "title": "第八条の二の四",
+      "caption": "（公的年金等受給者の扶養親族等申告書に記載すべき事項の電磁的方法による提供）",
+      "elm": "Mp-At_8_2_4",
+      "file": "articles/At_8_2_4.md",
       "breadcrumb": "第二章　道府県の普通税 > 第一節　道府県民税"
     },
     {
@@ -3937,7 +3945,7 @@
     {
       "num": "48_9_7_3",
       "title": "第四十八条の九の七の三",
-      "caption": "（公的年金等受給者の扶養親族等申告書に記載すべき事項の電磁的方法による提供）",
+      "caption": "（公的年金等受給者の扶養親族等申告書の提出を要しない公的年金等の額）",
       "elm": "Mp-At_48_9_7_3",
       "file": "articles/At_48_9_7_3.md",
       "breadcrumb": "第三章　市町村の普通税 > 第一節　市町村民税"
@@ -3945,7 +3953,7 @@
     {
       "num": "48_9_8",
       "title": "第四十八条の九の八",
-      "caption": "",
+      "caption": "（公的年金等受給者の扶養親族等申告書に記載すべき事項の電磁的方法による提供）",
       "elm": "Mp-At_48_9_8",
       "file": "articles/At_48_9_8.md",
       "breadcrumb": "第三章　市町村の普通税 > 第一節　市町村民税"
